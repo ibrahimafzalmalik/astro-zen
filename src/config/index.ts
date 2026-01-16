@@ -1,97 +1,84 @@
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
-  title: "Alejandro Múnez — Mobile & Web Developer",
-  author: "Alejandro Múnez Cuntez",
+  title: "Muhammad Ibrahim Afzal | AI Engineer & Software Developer",
+  author: "Muhammad Ibrahim Afzal",
   description:
-    "Software Engineer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
+    "Portfolio of Muhammad Ibrahim Afzal, an AI Engineer specializing in intelligent automation, Flutter mobile apps, and modern web technologies including Next.js and Tailwind CSS.",
   lang: "en",
-  siteLogo: "/alejandro-small.jpg",
+  siteLogo: "/images/avatar.jpg",
   navLinks: [
     { text: "Experience", href: "#experience" },
     { text: "Projects", href: "#projects" },
     { text: "About", href: "#about" },
   ],
   socialLinks: [
-    { text: "Twitter", href: "https://github.com/immois/astro-zen" },
-    { text: "LinkedIn", href: "https://github.com/immois/astro-zen" },
-    { text: "Github", href: "https://github.com/immois/astro-zen" },
-    { text: "Youtube", href: "https://github.com/immois/astro-zen" },
-    { text: "Dribbble", href: "https://github.com/immois/astro-zen" },
+    { text: "GitHub", href: "https://github.com/ibrahimafzalmalik" },
+    { text: "Twitter", href: "https://x.com/MIbrahimAfzal" },
+    { text: "LinkedIn", href: "https://www.linkedin.com/in/mibrahimafzal/" },
+    { text: "Youtube", href: "https://www.youtube.com/@ibrahimafzalmalik" },
+    { text: "Coursera", href: "https://www.coursera.org/learner/ibrahimafzalmalik" },
   ],
   socialImage: "/zen-og.png",
-  canonicalURL: "https://astro-zen.vercel.app",
+  canonicalURL: "https://www.yourname.dev",
 };
 
 export const SITE_CONTENT: SiteContent = {
   hero: {
-    name: "Alejandro Múnez",
-    specialty: "Mobile & Web Developer",
+    name: "M Ibrahim Afzal",
+    specialty: "AI Engineer | Software Engineer",
     summary:
-      "Developer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-    email: "example@email.com",
+      "AI Engineer with professional experience in building and deploying AI-driven systems, mobile applications, and modern web solutions. Currently working full-time at Globewyze on live, production-level AI projects with real business impact.",
+    email: "ibrahimafzal00@hotmail.com",
   },
   experience: [
     {
-      company: "Zalmart",
-      position: "Lead Android Developer",
-      startDate: "May 2018",
-      endDate: "Sept 2020",
+      company: "Globewyze Inc.",
+      position: "AI Engineer (Full-Time)",
+      startDate: "Nov 2025",
+      endDate: "Present",
       summary: [
-        "Implemented advanced memory management and code optimization techniques, resulting in a reduction in application load time by 40% and a decrease in crashes by 25%. This significantly improved user experience and increased user retention by 20%.",
-        "I led a team of developers in building and integrating new features using Jetpack Android components such as LiveData and ViewModel. This enabled us to build scalable and maintainable applications, reducing the crash rate by 20% and speeding up the time to delivery of new features by 15%.",
-        "Integrated Google Pay for in-app purchases, resulting in a 35% increase in mobile transaction revenue. Additionally, implemented Firebase Analytics to gain insights into user behavior, enabling data-driven optimizations and a 30% increase in user retention.",
+        "Working full-time on live, production-level AI systems used by real clients across multiple companies.",
+        "Designing and implementing AI-driven workflows for accounting and business automation.",
+        "Actively using Python, Claude Code, Cline Bot, and LLM-based pipelines in real-world deployments.",
+        "Contributing to multiple company projects simultaneously, collaborating with cross-functional teams.",
+        "Building and maintaining modern front-end interfaces using Next.js and Tailwind CSS.",
+        "Operating in a professional Agile environment, participating in planning, reviews, and delivery cycles.",
       ],
     },
     {
-      company: "Bankit",
-      position: "Mobile Developer",
-      startDate: "Feb 2017",
-      endDate: "May 2018",
+      company: "Evamp & Saanga",
+      position: "Flutter Developer Intern",
+      startDate: "Jun 2024",
+      endDate: "Aug 2024",
       summary: [
-        "I designed and developed a mobile application using Flutter, allowing it to be deployed on both Android and iOS with a single codebase. This reduced development time by 50% and maintenance costs by 30%, facilitating a consistent user experience on both platforms.",
-        "I integrated biometric authentication and data encryption, significantly improving the security of user data. This implementation resulted in a 40% increase in user trust and a 25% reduction in unauthorized access attempts.",
+        "Developed AR Magic Lens, a Flutter-based mobile application using Dart and Firebase.",
+        "Integrated backend services and ensured smooth UI/UX for mobile users.",
+        "Delivered a working MVP within internship duration using Agile practices.",
       ],
-    },
-    {
-      company: "Driveer",
-      position: "Frontend Developer",
-      startDate: "Jun 2015",
-      endDate: "Oct 2016",
-      summary:
-        "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
     },
   ],
   projects: [
     {
-      name: "Spotifu Music",
-      summary: "A music streaming app that emulates Spotify's core features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/spotifu.png",
+      name: "AR Magic Lens",
+      summary: "An augmented reality mobile application developed with Flutter and Firebase, enabling interactive object recognition and pronunciation learning for children.",
+      image: "/images/projects/ar-magic-lens.png",
     },
     {
-      name: "Shopp App",
-      summary: "An e-commerce platform that replicates Shopify's key features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/shopify-clon.png",
-    },
-    {
-      name: "ClonTagram",
-      summary: "A social network that replicates the features of Instagram",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/clone-ig.png",
+      name: "NUML University Website",
+      summary: "A full-stack university website built using HTML, CSS, JavaScript, and MS SQL Server with database-driven features to improve student interaction and content management.",
+      image: "/images/projects/numl-website.png",
     },
   ],
   about: {
     description: `
-      Hi, I’m Alejandro Múnez, a passionate Mobile and Web Developer with a knack for crafting seamless digital experiences. With a strong background in both Android and iOS development, as well as front-end web technologies, I thrive in the intersection where creativity meets technology.
+      I am an AI Engineer with professional experience in building, deploying, and maintaining AI-driven software solutions. My background in software engineering, combined with hands-on industry work, allows me to develop systems that are both technically robust and business-oriented.
 
-      Over the years, I’ve honed my skills in building robust, user-friendly applications that not only meet the needs of users but also push the boundaries of what’s possible. My projects range from innovative mobile applications to responsive web designs, all with a focus on performance, security, and scalability.
+      Currently, I work full-time at Globewyze Inc., where I contribute to live AI projects used by multiple companies. My role involves designing intelligent automation pipelines, working with large language models, and developing scalable front-end and back-end solutions using modern technologies.
+
+      I have experience across AI systems, mobile app development, and web technologies, with a strong focus on clean architecture, maintainable code, and real-world problem solving. I continuously learn and experiment with emerging tools to stay aligned with industry best practices.
     `,
-    image: "/alejandro-big.jpg",
+    image: "/images/about.jpg",
   },
 };
 

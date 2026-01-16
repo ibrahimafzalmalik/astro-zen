@@ -1,6 +1,5 @@
 ---
 import Section from "./Section.astro";
-import { Image } from "astro:assets";
 import type { ProjectProps } from "@types";
 
 interface Props {
@@ -25,30 +24,38 @@ const { projects } = Astro.props;
                 {name}
               </h3>
               <p class="text-base text-neutral">{summary}</p>
-              <div class="flex gap-5 pt-10 text-white">
-                <a
-                  href={linkSource}
-                  target="_blank"
-                  class="after:relative after:bottom-[-5px] after:content-[url(/external.svg)] hover:underline"
-                >
-                  Source
-                </a>
-                <a
-                  href={linkPreview}
-                  target="_blank"
-                  class="after:relative after:bottom-[-5px] after:content-[url(/external.svg)] hover:underline"
-                >
-                  Preview
-                </a>
-              </div>
+              {(linkSource || linkPreview) && (
+                <div class="flex gap-5 pt-10 text-white">
+                  {linkSource && (
+                    <a
+                      href={linkSource}
+                      target="_blank"
+                      class="after:relative after:bottom-[-5px] after:content-[url(/external.svg)] hover:underline"
+                    >
+                      Source
+                    </a>
+                  )}
+                  {linkPreview && (
+                    <a
+                      href={linkPreview}
+                      target="_blank"
+                      class="after:relative after:bottom-[-5px] after:content-[url(/external.svg)] hover:underline"
+                    >
+                      Preview
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
-            <div class="flex items-end justify-end overflow-hidden">
-              <Image
-                class="h-full w-[95%] rounded-ss-xl rounded-ee-2xl object-none object-left-top sm:h-[85%] sm:w-full"
+            <div class="flex items-center justify-center overflow-hidden p-4 sm:p-6 md:p-8">
+              <img
+                class={`h-full max-h-full w-full rounded-lg shadow-2xl transition-transform duration-300 hover:scale-105 ${
+                  image.includes("ar-magic-lens")
+                    ? "object-cover scale-100"
+                    : "object-contain"
+                }`}
                 src={image}
                 alt={name}
-                width="736"
-                height="483"
               />
             </div>
           </div>
