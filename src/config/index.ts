@@ -20,7 +20,7 @@ export const SITE_CONFIG: SiteConfig = {
     { text: "Coursera", href: "https://www.coursera.org/learner/ibrahimafzalmalik" },
   ],
   socialImage: "/zen-og.png",
-  canonicalURL: "https://www.yourname.dev",
+  canonicalURL: "https://ibrahimafzalseportfolio.vercel.app/",
 };
 
 export const SITE_CONTENT: SiteContent = {
